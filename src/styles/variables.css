@@ -1,0 +1,41 @@
+:root {
+  /* paleta de colores base */
+  --color-espresso: #3A2A24;
+  --color-crema: #F5EFE6;
+  --color-verde-oliva: #69745B;
+  --color-terracota: #B56E4A;
+  --color-carbon: #242424;
+  --color-blanco: #FFFFFF;
+
+  /* Asignación Temática (Light Mode por defecto) */
+  --bg-primary: var(--color-crema);
+  --bg-secondary: var(--color-blanco);
+  --text-primary: var(--color-carbon);
+  --text-secondary: var(--color-espresso);
+  --accent: var(--color-terracota);
+  --accent-hover: #9c5c3c; 
+  --nature: var(--color-verde-oliva);
+
+  /* Tipografía */
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* Espaciado 8px para consistencia */
+  --space-xs: 0.5rem;   /* 8px */
+  --space-sm: 1rem;     /* 16px */
+  --space-md: 1.5rem;   /* 24px */
+  --space-lg: 2rem;     /* 32px */
+  --space-xl: 3rem;     /* 48px */
+  --space-2xl: 4rem;    /* 64px */
+
+  /* Transiciones */
+  --transition-fast: 0.2s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+}
+
+html.dark {
+  --bg-primary: var(--color-carbon);
+  --bg-secondary: #1a1a1a;
+  --text-primary: var(--color-crema);
+  --text-secondary: #dcd3c6;
+}
